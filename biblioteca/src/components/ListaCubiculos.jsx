@@ -30,7 +30,7 @@ function ListaCubiculos({ onReservar, seleccionado }) {
             >
               <div className="card-body">
                 <div className="d-flex justify-content-between align-items-center mb-3">
-                  <span className="cubiculo-numero">Cubículo {c.numero}</span>
+                  <span className="cubiculo-numero"> {c.numero}</span>
                   <span className="badge rounded-pill text-bg-primary">
                     {c.piso}
                   </span>
