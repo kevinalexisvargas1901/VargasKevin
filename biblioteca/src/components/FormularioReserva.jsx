@@ -38,7 +38,7 @@ function FormularioReserva({ cubiculo, onReservaGuardada }) {
   return (
     <form onSubmit={reservar} className="card form-card shadow-sm mt-4">
       <div className="card-body p-4">
-        <h2 className="h4 mb-1">Reservar cubículo {cubiculo.numero}</h2>
+        <h2 className="h4 mb-1">Reservar {cubiculo.numero}</h2>
         <p className="text-muted mb-4">
           {cubiculo.piso} · Capacidad: {cubiculo.capacidad} personas
         </p>
