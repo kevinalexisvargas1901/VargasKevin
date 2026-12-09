@@ -17,7 +17,7 @@ function FormularioReserva({ cubiculo, onReservaGuardada }) {
   if (!cubiculo) {
     return (
       <div className="alert alert-light border text-center mt-4">
-        👆 Elige un cubículo para hacer tu reserva.
+        Elige un cubículo para hacer tu reserva.
       </div>
     );
   }
@@ -40,7 +40,7 @@ function FormularioReserva({ cubiculo, onReservaGuardada }) {
       <div className="card-body p-4">
         <h2 className="h4 mb-1">Reservar cubículo {cubiculo.numero}</h2>
         <p className="text-muted mb-4">
-          Piso {cubiculo.piso} · Capacidad: {cubiculo.capacidad} personas
+          {cubiculo.piso} · Capacidad: {cubiculo.capacidad} personas
         </p>
 
         <div className="mb-3">
